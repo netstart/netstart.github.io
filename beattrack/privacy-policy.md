@@ -1,8 +1,8 @@
 # Política de privacidade — BeatTrack
 
-*Versão 1.5 · 28/11/2026 · English version below.*
+*Versão 1.6 · 29/11/2026 · English version below.*
 
-Última atualização: 28 de novembro de 2026
+Última atualização: 29 de novembro de 2026
 
 ## Português (Brasil)
 
@@ -23,11 +23,12 @@ Como agente de tratamento de pequeno porte (Resolução CD/ANPD nº 2/2022), nã
 
 Nada disso identifica você nem é enviado para nós.
 
-**Backup na sua conta Google.** Se o backup do Android estiver ligado no aparelho, o próprio Android copia para a sua conta Google **só as estruturas manuais e a ordem da lista**, e as devolve quando você reinstala o app ou troca de aparelho. O backup é do Google, criptografado, e nós não temos acesso a ele; você o desliga nas configurações do Android (<https://support.google.com/android/answer/2819582>).
+**Backup na sua conta Google.** Se o backup do Android estiver ligado no aparelho, o próprio Android copia para a sua conta Google **só as estruturas das músicas (seções e frases) e a ordem da lista**, e as devolve quando você reinstala o app ou troca de aparelho. O backup é do Google, criptografado, e nós não temos acesso a ele; você o desliga nas configurações do Android (<https://support.google.com/android/answer/2819582>).
 
 **Internet.** O app usa a internet só para:
 - **os anúncios** (veja abaixo);
 - **baixar o modelo de separação**, cerca de 300 MB, só em instalações que não o trazem embutido e só quando você pede. O download vem do GitHub (<https://github.com/netstart/music-beat-android/releases>), que, como qualquer site, recebe o endereço IP do aparelho e o trata conforme a política dele (<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>).
+- **consultar o catálogo de estruturas**, ao abrir uma música que ainda não tem estrutura no aparelho: o app baixa do GitHub a lista pública de estruturas (<https://github.com/netstart/music-beat-android/tree/main/structures>), no máximo uma vez por dia, e, se a música estiver nela, o arquivo da estrutura dela. Nada do aparelho é enviado; como qualquer site, o GitHub recebe o endereço IP e, no segundo caso, sabe qual arquivo do catálogo foi baixado.
 - **enviar uma estrutura manual para o GitHub**, só quando você toca em "Enviar para o GitHub": o app abre o navegador numa issue **pública** do repositório do app, já preenchida com a estrutura (título, artista e seções). Nada é enviado se você não publicar; publicando, ela fica visível para qualquer pessoa, com a sua conta do GitHub, e o GitHub a trata conforme a política dele (<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>).
 
 **Anúncios.** O app mostra um banner do Google AdMob no fim da tela principal, depois do conteúdo. Não há anúncio de tela cheia nem anúncio que interrompa a música.
@@ -58,7 +59,7 @@ Onde a lei exige (por exemplo, no Espaço Econômico Europeu, no Reino Unido, na
 
 As permissões do Android são:
 - leitura de áudio (`READ_MEDIA_AUDIO` / `READ_EXTERNAL_STORAGE`);
-- internet e estado da rede (anúncios e download do modelo);
+- internet e estado da rede (anúncios, download do modelo e catálogo de estruturas);
 - ID de publicidade (`AD_ID`, usado pelo SDK do Google Mobile Ads).
 
 **Crianças e adolescentes.** O app é para maiores de 13 anos, não é direcionado a crianças e não faz parte do programa Famílias da Google Play. Não coletamos dados de ninguém, inclusive de menores de 13 anos (COPPA, nos EUA). Se você está abaixo da idade de consentimento digital do seu país (entre 13 e 16 anos na União Europeia), peça a um responsável para fazer a escolha do formulário de anúncios, ou escolha não consentir. Para adolescentes no Brasil, o tratamento segue o melhor interesse deles (LGPD art. 14).
@@ -96,11 +97,12 @@ As a small-scale processing agent (ANPD Resolution 2/2022), we have not appointe
 
 None of it identifies you or is sent to us.
 
-**Backup to your Google account.** If Android backup is on for your device, Android itself copies to your Google account **only the manual structures and the list order**, and restores them when you reinstall the app or change devices. The backup is Google's, encrypted, and we have no access to it; you turn it off in Android settings (<https://support.google.com/android/answer/2819582>).
+**Backup to your Google account.** If Android backup is on for your device, Android itself copies to your Google account **only the song structures (sections and phrases) and the list order**, and restores them when you reinstall the app or change devices. The backup is Google's, encrypted, and we have no access to it; you turn it off in Android settings (<https://support.google.com/android/answer/2819582>).
 
 **Internet.** The app uses the internet only for:
 - **ads** (see below);
 - **downloading the separation model**, about 300 MB, only on installs that do not include it and only when you ask for it. The download comes from GitHub (<https://github.com/netstart/music-beat-android/releases>), which, like any website, receives the device's IP address and handles it under its own policy (<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>).
+- **checking the structure catalog**, when you open a song that has no structure on the device yet: the app downloads from GitHub the public list of structures (<https://github.com/netstart/music-beat-android/tree/main/structures>), at most once a day, and, if the song is on it, that song's structure file. Nothing from the device is sent; like any website, GitHub receives the IP address and, in the second case, knows which catalog file was downloaded.
 - **sending a manual structure to GitHub**, only when you tap "Send to GitHub": the app opens the browser on a **public** issue in the app's repository, pre-filled with the structure (title, artist and sections). Nothing is sent unless you publish it; once published it is visible to anyone, under your GitHub account, and GitHub handles it under its own policy (<https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>).
 
 **Ads.** The app shows a Google AdMob banner at the end of the main screen, after the content. There are no full-screen ads and no ads that interrupt the music.
@@ -131,7 +133,7 @@ Where the law requires it (for example in the European Economic Area, the UK, Sw
 
 The Android permissions are:
 - audio read access (`READ_MEDIA_AUDIO` / `READ_EXTERNAL_STORAGE`);
-- internet and network state (ads and the model download);
+- internet and network state (ads, the model download and the structure catalog);
 - advertising ID (`AD_ID`, used by the Google Mobile Ads SDK).
 
 **Children and teens.** The app is for ages 13 and up, is not directed to children and is not part of Google Play's Families program. We collect no data from anyone, including children under 13 (COPPA, in the US). If you are below your country's age of digital consent (between 13 and 16 in the EU), ask a parent or guardian to make the choice in the ads consent form, or choose not to consent. For teens in Brazil, processing follows their best interest (LGPD art. 14).
