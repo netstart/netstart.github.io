@@ -10,7 +10,7 @@
 > data). Revise a seção "Anúncios" se mudar a rede de anúncios, o SDK ou se passar a haver servidor
 > próprio. O guia de publicação continua em `docs/store/play-console-guia.md` do hyakki.
 
-Última atualização: 27 de novembro de 2026
+Última atualização: 28 de dezembro de 2026
 
 ## Português (Brasil)
 
@@ -21,7 +21,7 @@ independente para Android e para PC (Windows, vendido na Steam) feito por um des
 
 **Resumo.** O jogo não cria uma conta própria nem tem chat ou conteúdo enviado por jogadores. No
 Android, o Google Play Games autentica o perfil do jogador para os placares; o jogo envia ao Google
-os resultados das partidas solo e mostra o nome de jogador do serviço. Não temos servidor próprio
+os resultados das partidas solo e mostra o nome de jogador do serviço. Se você quiser, o jogo também guarda uma cópia do seu progresso na sua conta do Play Games (veja "Save na nuvem"). Não temos servidor próprio
 nem recebemos esses dados. O jogo não pede sua localização, contatos, fotos, microfone ou câmera.
 No Android, o jogo mostra apenas anúncios premiados opcionais, que você escolhe assistir; não há
 anúncio ao abrir o jogo. Nenhum anúncio interrompe uma partida. O jogo pede seu consentimento onde a
@@ -29,15 +29,14 @@ lei exige. Na versão de PC (Steam), o jogo é pago e já vem completo: não há
 publicidade nem compras no jogo (veja "Versão de PC (Steam)").
 
 **O que fica no seu aparelho.** O progresso (ryō, desbloqueios, conquistas, a sequência do Desafio Diário, quantas Bênçãos do Santuário você usou no dia, quais ofertas do jogo você já viu e as configurações, incluindo as opções de acessibilidade, como o modo daltônico, o tremor de tela e as legendas), uma partida suspensa e um registro local das partidas, usado só para equilibrar o jogo dentro do próprio
-aparelho, ficam salvos na memória interna do aparelho. Esses dados não são enviados a nós nem a
-terceiros. Se o backup do Android estiver ligado no aparelho, o progresso, a partida suspensa e as
+aparelho, ficam salvos na memória interna do aparelho. Esses dados não são enviados a nós nem a terceiros, exceto a cópia do progresso que você decidir salvar na nuvem (veja "Save na nuvem"). Se o backup do Android estiver ligado no aparelho, o progresso, a partida suspensa e as
 configurações (não o registro das partidas) podem entrar no backup da sua própria conta Google
 (Google Drive, criptografado no Android 9 ou superior) e voltar ao reinstalar o jogo ou trocar de
 celular; você controla isso nas configurações do aparelho. Apagar o app ou usar Opções › Apagar
 progresso remove tudo do aparelho, de forma definitiva.
 
 **Permissões (Android).** O jogo funciona sem internet. As permissões de internet e de estado da rede existem
-para os anúncios, para a compra pelo Google Play e para o cooperativo na rede local; a vibração é usada nos efeitos do
+para os anúncios, para a compra pelo Google Play, para o Google Play Games (ranking e save na nuvem) e para o cooperativo na rede local; a permissão de notificações é opcional e só é pedida quando você liga o lembrete diário; a vibração é usada nos efeitos do
 jogo e pode ser desligada em Opções. As bibliotecas do Google incluídas no app também declaram as
 permissões de ID de publicidade (`AD_ID`) e de faturamento do Google Play (`BILLING`).
 
@@ -53,6 +52,16 @@ O público que pode ver o perfil e os resultados depende das opções de privaci
 Play Games. Você pode consultar ou excluir os dados de jogos pela tela do perfil Google Play Games
 ou pela sua Conta Google. O ranking exige internet e está disponível apenas no Android; a versão
 de PC não usa esse serviço.
+
+**Save na nuvem (Android, opcional).** Em Opções, você pode salvar uma cópia do seu progresso na sua conta do Google Play Games, usando os Jogos Salvos do Google, e restaurá-la depois. O jogo só envia, restaura ou apaga a cópia quando você toca na ação e confirma. Se você já tinha salvado sem internet, o Play Games conclui aquele envio quando a conexão voltar.
+
+A cópia contém o progresso do jogo (por exemplo: fases vencidas, moedas do jogo, melhorias, guardiões, estatísticas, missões e prêmios recebidos), a data em que foi salva e a versão do jogo. Ela não contém seu nome, e-mail, identificador da conta, compras, configurações do aparelho nem a escolha de consentimento de anúncios.
+
+A cópia fica na sua conta do Google e é tratada conforme a [Política de Privacidade do Google](https://policies.google.com/privacy). Nós não mantemos servidor próprio com esses dados. O Google Play Games também pode coletar o perfil de jogador, dados de uso e de diagnóstico para prestar o serviço.
+
+Para apagar a cópia, use Opções › Apagar a cópia. Você também pode apagar seus dados do Play Games em <https://play.google.com/games/profile>. Ao restaurar, o progresso anterior fica guardado só no aparelho para que você possa desfazer.
+
+**Lembrete diário (Android, opcional).** O lembrete diário vem desligado. Quando você o liga em Opções, o jogo pede a permissão de notificações. O aviso é agendado no próprio aparelho: não usa servidor nosso, não envia dados e aparece no máximo uma vez por dia. Você pode desligá-lo em Opções ou nas configurações do Android.
 
 **Anúncios (Android).** No Android, o jogo usa o Google AdMob apenas para anúncios premiados que você escolhe
 assistir; não há anúncio ao abrir o jogo e nenhum anúncio interrompe uma partida. Cada anúncio só aparece quando você toca para assistir, em troca de uma recompensa no jogo (por exemplo, na Loja, para reviver, para dobrar o ryō ou na Bênção do Santuário, que nos Resultados dá mais uma sorte do baú, até 3 vezes por dia); não há anúncio intersticial, banner nem anúncio obrigatório. Quem fez a compra "Apoiar o jogo" recebe as recompensas sem assistir anúncio. O SDK do Google Mobile Ads, operado pelo Google,
@@ -99,8 +108,7 @@ dados, escreva para o contato acima.
 
 **Segurança, retenção e exclusão.** Não guardamos dados em servidores próprios, então não há nada a
 reter ou excluir do nosso lado. Os dados locais ficam até você apagar o progresso ou desinstalar o
-app; uma cópia no backup do Android fica na sua conta Google e segue as regras e as ferramentas de
-backup do Google. No PC, os dados locais ficam até você apagar o progresso ou a pasta de dados do
+app; uma cópia no backup do Android fica na sua conta Google e segue as regras e as ferramentas de backup do Google. A cópia do save na nuvem fica na sua conta do Play Games até você apagá-la; apagar o progresso no aparelho ou desinstalar o app não a apaga. No PC, os dados locais ficam até você apagar o progresso ou a pasta de dados do
 jogo. Dados tratados pelo Google seguem os prazos e as ferramentas do Google (por
 exemplo, a redefinição do ID de publicidade e <https://myaccount.google.com>); dados da sua conta
 Steam seguem as regras e as ferramentas da Valve.
@@ -111,7 +119,7 @@ Steam seguem as regras e as ferramentas da Valve.
 
 - Anúncios personalizados e acesso a identificadores do aparelho, onde a lei exige: seu consentimento (LGPD art. 7º, I; GDPR art. 6(1)(a) e art. 5(3) da Diretiva ePrivacy), que você pode retirar a qualquer momento em Opções › Privacidade e anúncios, sem afetar o que já foi feito antes.
 - Anúncios não personalizados, medição e prevenção de fraude: legítimo interesse em manter o jogo gratuito e seguro (LGPD art. 7º, IX; GDPR art. 6(1)(f)), ou consentimento onde a lei o exigir.
-- Compras, ranking do Google Play Games e cooperativo local: execução do contrato e do recurso que você pediu (LGPD art. 7º, V; GDPR art. 6(1)(b)).
+- Compras, ranking e save na nuvem do Google Play Games, lembrete diário e cooperativo local: execução do contrato e do recurso que você pediu (LGPD art. 7º, V; GDPR art. 6(1)(b)).
 
 **Transferência internacional.** O Google (anúncios, compras e Google Play Games) e a Valve (Steam) podem tratar dados em servidores fora do seu país, inclusive nos EUA. O Google adota cláusulas contratuais padrão e o EU-U.S. Data Privacy Framework (<https://business.safety.google/adsprocessorterms/>), salvaguardas aceitas pela LGPD (art. 33) e pelo GDPR (capítulo V).
 
@@ -128,7 +136,7 @@ Como nós não guardamos dados pessoais seus, a maioria desses direitos se exerc
 
 Se preferir, escreva para [netstart@gmail.com](mailto:netstart@gmail.com): respondemos em até 15 dias (LGPD art. 19) ou um mês (GDPR art. 12). Você também pode reclamar à ANPD (<https://www.gov.br/anpd>) ou à autoridade de proteção de dados do seu país (no Espaço Econômico Europeu: <https://edpb.europa.eu/about-edpb/about-edpb/members_en>; no Reino Unido: <https://ico.org.uk>).
 
-**Residentes nos EUA (Califórnia e outros estados).** Nos últimos 12 meses, as únicas categorias de dados pessoais envolvidas foram identificadores (ID de publicidade, IP), atividade de internet (interações com anúncios) e geolocalização aproximada, recebidas pelo Google pelo SDK de anúncios (e, com o perfil do Google Play Games autenticado, o nome de jogador e a pontuação). Nós não vendemos dados por dinheiro, mas o uso desses identificadores para publicidade comportamental pode ser considerado "venda" ou "compartilhamento" pela CCPA/CPRA e leis semelhantes. Para recusar, use Opções › Privacidade e anúncios ("Don't sell or share my data", onde o formulário do Google aparecer) ou exclua o ID de publicidade nas configurações do Android. Não coletamos dados sensíveis e não tratamos de forma diferente quem exerce esses direitos.
+**Residentes nos EUA (Califórnia e outros estados).** Nos últimos 12 meses, as únicas categorias de dados pessoais envolvidas foram identificadores (ID de publicidade, IP), atividade de internet (interações com anúncios) e geolocalização aproximada, recebidas pelo Google pelo SDK de anúncios (e, com o perfil do Google Play Games autenticado, o nome de jogador, a pontuação e, se você usar o save na nuvem, a cópia do progresso). Nós não vendemos dados por dinheiro, mas o uso desses identificadores para publicidade comportamental pode ser considerado "venda" ou "compartilhamento" pela CCPA/CPRA e leis semelhantes. Para recusar, use Opções › Privacidade e anúncios ("Don't sell or share my data", onde o formulário do Google aparecer) ou exclua o ID de publicidade nas configurações do Android. Não coletamos dados sensíveis e não tratamos de forma diferente quem exerce esses direitos.
 
 **Adolescentes e idade de consentimento.** Se você está abaixo da idade de consentimento digital do seu país (entre 13 e 16 anos na União Europeia), peça a um responsável para fazer a escolha do formulário de anúncios, ou escolha não consentir. Não coletamos, de forma intencional, dados de menores de 13 anos (COPPA, nos EUA). Para adolescentes no Brasil, o tratamento segue o melhor interesse deles (LGPD art. 14).
 
@@ -143,7 +151,7 @@ who is the controller of the data described here. Privacy contact: **netstart@gm
 
 **Summary.** The game does not create its own account and has no chat or user-generated content. On
 Android, Google Play Games authenticates the player’s profile for leaderboards; the game sends solo
-run results to Google and displays the service’s player name. We run no server of our own and do not
+run results to Google and displays the service’s player name. If you choose to, the game also stores a copy of your progress in your Play Games account (see "Cloud save"). We run no server of our own and do not
 receive this data. The game does not ask for your location, contacts, photos, microphone or camera.
 On Android, the game shows only optional rewarded ads that you choose to watch; there is no ad
 when the game opens. No ad interrupts a run. The game asks for your consent where the law requires
@@ -152,14 +160,14 @@ no in-game purchases (see "PC edition (Steam)").
 
 **What stays on your device.** Progress (ryō, unlocks, achievements, your Daily Challenge streak, how many Shrine Blessings you used that day, which in-game offers you have already seen and settings, including accessibility options such as color-blind mode, screen shake and captions), a suspended run and
 a local log of runs, used only to balance the game on the device itself, are stored in the device's
-internal storage. This data is not sent to us or to third parties. If Android backup is turned on
+internal storage. This data is not sent to us or to third parties, except for the copy of your progress that you choose to save to the cloud (see "Cloud save"). If Android backup is turned on
 for the device, your progress, suspended run and settings (not the run log) may be included in your
 own Google Account backup (Google Drive, encrypted on Android 9 or later) and come back when you
 reinstall the game or switch phones; you control this in the device settings. Uninstalling the app
 or using Options › Erase progress removes everything from the device permanently.
 
 **Permissions (Android).** The game works offline. The internet and network-state permissions exist for ads,
-for purchases through Google Play and for local network co-op; vibration is used for game effects and can be
+for purchases through Google Play, for Google Play Games (leaderboard and cloud save) and for local network co-op; the notification permission is optional and is requested only when you turn on the daily reminder; vibration is used for game effects and can be
 turned off in Options. The Google libraries bundled with the app also declare the advertising ID
 (`AD_ID`) and Google Play billing (`BILLING`) permissions.
 
@@ -174,6 +182,16 @@ privacy information](https://support.google.com/googleplay/answer/3129346?hl=en)
 profile and results depends on the Google Play Games profile privacy settings. You can review or
 delete game data from the Google Play Games profile or your Google Account. The leaderboard needs
 an internet connection and is available only on Android; the PC edition does not use this service.
+
+**Cloud save (Android, optional).** In Options, you can save a copy of your progress to your Google Play Games account, using Google’s Saved Games, and restore it later. The game sends, restores or erases the copy only when you tap the action and confirm. If you saved while offline, Play Games completes that upload when the connection returns.
+
+The copy contains your game progress (for example: cleared stages, in-game currency, upgrades, guardians, statistics, missions and rewards received), the date it was saved and the game version. It does not contain your name, email, account identifier, purchases, device settings or advertising consent choice.
+
+The copy is stored in your Google account and handled under [Google’s Privacy Policy](https://policies.google.com/privacy). We keep no server of our own with this data. Google Play Games may also collect the gamer profile, usage data and diagnostics to provide the service.
+
+To erase the copy, use Options › Erase the copy. You can also delete your Play Games data at <https://play.google.com/games/profile>. When you restore, the previous progress is kept only on the device so that you can undo.
+
+**Daily reminder (Android, optional).** The daily reminder is off by default. When you turn it on in Options, the game asks for the notification permission. The reminder is scheduled on the device itself: it uses no server of ours, sends no data and appears at most once a day. You can turn it off in Options or in the Android settings.
 
 **Ads (Android).** On Android, the game uses Google AdMob only for
 rewarded ads that you choose to watch; there is no ad when the game opens and no ad ever interrupts a
@@ -220,7 +238,7 @@ the contact above.
 **Security, retention and deletion.** We keep no data on our own servers, so there is nothing to
 retain or delete on our side. Leaderboard data sent to Google follows Google Play Games’ retention
 periods and deletion tools. Local data stays until you erase your progress or uninstall the app; a
-copy in the Android backup stays in your Google Account and follows Google's backup rules and tools.
+copy in the Android backup stays in your Google Account and follows Google's backup rules and tools. The cloud save copy stays in your Play Games account until you erase it; erasing the progress on the device or uninstalling the app does not erase it.
 On PC, local data stays until you erase your progress or delete the game's data folder.
 Data processed by Google follows Google's retention periods and tools (for example, resetting the
 advertising ID and <https://myaccount.google.com>); your Steam account data follows Valve's rules
@@ -232,7 +250,7 @@ and tools.
 
 - Personalized ads and access to device identifiers, where the law requires it: your consent (GDPR art. 6(1)(a) and art. 5(3) of the ePrivacy Directive; LGPD art. 7, I), which you can withdraw at any time in Options › Privacy and ads, without affecting what was done before.
 - Non-personalized ads, measurement and fraud prevention: legitimate interest in keeping the game free and secure (GDPR art. 6(1)(f); LGPD art. 7, IX), or consent where the law requires it.
-- Purchases, the Google Play Games leaderboard and local co-op: performing the contract and the feature you asked for (GDPR art. 6(1)(b); LGPD art. 7, V).
+- Purchases, the Google Play Games leaderboard and cloud save, the daily reminder and local co-op: performing the contract and the feature you asked for (GDPR art. 6(1)(b); LGPD art. 7, V).
 
 **International transfers.** Google (ads, purchases and Google Play Games) and Valve (Steam) may process data on servers outside your country, including in the US. Google relies on standard contractual clauses and the EU-U.S. Data Privacy Framework (<https://business.safety.google/adsprocessorterms/>), safeguards recognized by the GDPR (chapter V) and the LGPD (art. 33).
 
@@ -249,7 +267,7 @@ Since we hold no personal data about you, most of these rights are exercised dir
 
 You can also write to [netstart@gmail.com](mailto:netstart@gmail.com): we reply within one month (GDPR art. 12) or 15 days (LGPD art. 19). You may also complain to your data protection authority (in the European Economic Area: <https://edpb.europa.eu/about-edpb/about-edpb/members_en>; in the UK: <https://ico.org.uk>; in Brazil: <https://www.gov.br/anpd>).
 
-**US residents (California and other states).** In the last 12 months, the only categories of personal information involved were identifiers (advertising ID, IP address), internet activity (ad interactions) and approximate geolocation, received by Google through the ads SDK (and, with the Google Play Games profile authenticated, the player name and score). We do not sell data for money, but using these identifiers for cross-context behavioral advertising may count as a "sale" or "sharing" under the CCPA/CPRA and similar laws. To opt out, use Options › Privacy and ads ("Don't sell or share my data", where Google's form appears) or delete the advertising ID in Android settings. We collect no sensitive personal information and do not discriminate against anyone who exercises these rights.
+**US residents (California and other states).** In the last 12 months, the only categories of personal information involved were identifiers (advertising ID, IP address), internet activity (ad interactions) and approximate geolocation, received by Google through the ads SDK (and, with the Google Play Games profile authenticated, the player name, the score and, if you use cloud save, the copy of your progress). We do not sell data for money, but using these identifiers for cross-context behavioral advertising may count as a "sale" or "sharing" under the CCPA/CPRA and similar laws. To opt out, use Options › Privacy and ads ("Don't sell or share my data", where Google's form appears) or delete the advertising ID in Android settings. We collect no sensitive personal information and do not discriminate against anyone who exercises these rights.
 
 **Teens and age of consent.** If you are below your country's age of digital consent (between 13 and 16 in the EU), ask a parent or guardian to make the choice in the ads consent form, or choose not to consent. We do not knowingly collect data from children under 13 (COPPA, in the US). For teens in Brazil, processing follows their best interest (LGPD art. 14).
 
